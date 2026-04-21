@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendly | Turn vending into experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        vendly: {
+                            light: '#FFF9F5', // Warm off-white
+                            coral: '#FF6B4A', // Vibrant summer coral
+                            sand: '#F4EBE1',  // Light sand
+                            dark: '#1A1A1A',  // Soft black
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FFF9F5;
+            color: #1A1A1A;
+            overflow-x: hidden;
+        }
+        
+        /* Subtiele achtergrond elementen voor extra diepte zonder foto's */
+        .bg-shape-1 {
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255,107,74,0.08) 0%, rgba(255,249,245,0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+        }
+        .bg-shape-2 {
+            position: absolute;
+            bottom: -10%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(244,235,225,0.6) 0%, rgba(255,249,245,0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-vendly-coral selection:text-white relative">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-vendly-light/90 backdrop-blur-md border-b border-gray-200/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-heading font-bold tracking-tight text-vendly-dark" data-aos="fade-right">Vendly.</div>
+            <a href="#contact" data-aos="fade-left" class="hidden md:inline-block px-6 py-2.5 bg-vendly-dark text-white font-medium rounded-full hover:bg-vendly-coral transition-colors duration-300">
+                Contact opnemen
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative min-h-[90vh] flex items-center justify-center pt-32 pb-20 overflow-hidden">
+        <div class="bg-shape-1"></div>
+        <div class="bg-shape-2"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h1 data-aos="fade-up" class="text-6xl md:text-8xl font-heading font-extrabold leading-tight mb-8 text-vendly-dark tracking-tight">
+                Turn vending <br>
+                <span class="text-vendly-coral">into experience.</span>
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="100" class="text-xl md:text-2xl text-gray-600 mb-12 leading-relaxed font-light max-w-3xl mx-auto">
+                Vendly plaatst slimme vending machines met trendgedreven en wisselende producten op drukke locaties zoals zomerbars, events en recreatieplekken.
+            </p>
+            <div data-aos="fade-up" data-aos-delay="200" class="flex flex-wrap justify-center gap-6">
+                <a href="#contact" class="px-10 py-4 bg-vendly-coral text-white font-medium rounded-full hover:bg-orange-600 transition-colors duration-300 shadow-lg shadow-vendly-coral/30 hover:-translate-y-1">
+                    Contact opnemen
+                </a>
+                <a href="#wat-we-doen" class="px-10 py-4 bg-white text-vendly-dark font-medium rounded-full border border-gray-200 hover:border-vendly-dark transition-all duration-300 hover:-translate-y-1">
+                    Ontdek meer
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. WAT WE DOEN -->
+    <section id="wat-we-doen" class="py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 data-aos="fade-up" class="text-sm font-bold tracking-widest text-vendly-coral uppercase mb-4">Wat we doen</h2>
+                <h3 data-aos="fade-up" data-aos-delay="100" class="text-4xl lg:text-6xl font-heading font-bold mb-6">Meer dan een automaat.</h3>
+                <p data-aos="fade-up" data-aos-delay="200" class="text-xl text-gray-600 font-light leading-relaxed">
+                    Wij plaatsen en beheren slimme vending machines op toplocaties met een selectie van wisselende producten die inspelen op trends en impulsverkoop.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div data-aos="fade-up" data-aos-delay="100" class="bg-vendly-light p-10 rounded-[2rem] hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-heading font-bold mb-4">Impulsverkoop</h4>
+                    <p class="text-gray-600 font-light text-base leading-relaxed">Producten die op het juiste moment de aandacht trekken en zorgen voor een spontane aankoop.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200" class="bg-vendly-light p-10 rounded-[2rem] hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-heading font-bold mb-4">Trendgedreven</h4>
+                    <p class="text-gray-600 font-light text-base leading-relaxed">We bieden aan wat nu populair is, van viral food & drinks tot beauty en lifestyle items.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300" class="bg-vendly-light p-10 rounded-[2rem] hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-heading font-bold mb-4">Wisselend aanbod</h4>
+                    <p class="text-gray-600 font-light text-base leading-relaxed">Een dynamische productselectie die regelmatig vernieuwt om verrassend en relevant te blijven.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400" class="bg-vendly-light p-10 rounded-[2rem] hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-heading font-bold mb-4">Beleving</h4>
+                    <p class="text-gray-600 font-light text-base leading-relaxed">Het gaat niet om de aankoop zelf, maar om de positieve ervaring en sfeer op jullie locatie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CONCEPT -->
+    <section class="py-32 bg-vendly-sand relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-30" style="background-image: radial-gradient(#FF6B4A 1px, transparent 1px); background-size: 40px 40px;"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+            <h2 data-aos="fade-up" class="text-sm font-bold tracking-widest text-vendly-coral uppercase mb-4">Concept</h2>
+            <h3 data-aos="fade-up" data-aos-delay="100" class="text-5xl lg:text-7xl font-heading font-extrabold mb-10">Van product <br><span class="text-vendly-coral">naar moment.</span></h3>
+            
+            <div data-aos="fade-up" data-aos-delay="200" class="bg-white/60 backdrop-blur-md p-10 md:p-16 rounded-[3rem] shadow-xl border border-white">
+                <p class="text-xl md:text-2xl text-gray-800 font-light leading-relaxed mb-8">
+                    Bij Vendly draait het rond het creëren van kleine belevingsmomenten via vending. We stappen af van het traditionele imago van een automaat.
+                </p>
+                <p class="text-xl md:text-2xl text-gray-800 font-light leading-relaxed">
+                    Elke aankoop moet verrassend, aantrekkelijk en deelbaar zijn. Of het nu gaat om een viral drankje op een festival, of een trendy beauty product in een club; wij brengen het juiste product op het juiste moment.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. VOOR LOCATIES -->
+    <section class="py-32 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 data-aos="fade-up" class="text-sm font-bold tracking-widest text-vendly-coral uppercase mb-4">Voor locaties</h2>
+                <h3 data-aos="fade-up" data-aos-delay="100" class="text-4xl lg:text-6xl font-heading font-bold mb-6">Extra omzet zonder extra werk.</h3>
+                <p data-aos="fade-up" data-aos-delay="200" class="text-xl text-gray-600 font-light leading-relaxed max-w-3xl mx-auto">
+                    Verrijk uw locatie met een Vendly experience en geniet van de voordelen, zonder dat u er zelf omkijken naar heeft.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div data-aos="fade-up" data-aos-delay="100" class="flex items-start p-8 rounded-3xl bg-gray-50 hover:bg-vendly-light transition-colors duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mr-6 text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-heading font-bold mb-3">Extra inkomsten</h4>
+                        <p class="text-gray-600 font-light text-lg leading-relaxed">Geniet van een nieuwe inkomstenbron via een vaste huurvergoeding of een aantrekkelijk omzetdeel.</p>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="200" class="flex items-start p-8 rounded-3xl bg-gray-50 hover:bg-vendly-light transition-colors duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mr-6 text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-heading font-bold mb-3">Volledig beheer</h4>
+                        <p class="text-gray-600 font-light text-lg leading-relaxed">Wij regelen alles: van plaatsing en het continu aanvullen van de voorraad, tot technisch onderhoud.</p>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="300" class="flex items-start p-8 rounded-3xl bg-gray-50 hover:bg-vendly-light transition-colors duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mr-6 text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-heading font-bold mb-3">Geen extra werk</h4>
+                        <p class="text-gray-600 font-light text-lg leading-relaxed">Uw team kan zich blijven focussen op de core business, wij doen de rest.</p>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="400" class="flex items-start p-8 rounded-3xl bg-gray-50 hover:bg-vendly-light transition-colors duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mr-6 text-vendly-coral">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-heading font-bold mb-3">Extra aantrekkingskracht</h4>
+                        <p class="text-gray-600 font-light text-lg leading-relaxed">Trek meer bezoekers aan met een verrassend aanbod dat de totaalbeleving versterkt.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BELEVING & SOCIAL MEDIA -->
+    <section class="py-32 bg-vendly-light overflow-hidden relative">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-white rounded-full blur-3xl opacity-50 z-0"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+            <h2 data-aos="fade-up" class="text-sm font-bold tracking-widest text-vendly-coral uppercase mb-4">Beleving & Social Media</h2>
+            <h3 data-aos="fade-up" data-aos-delay="100" class="text-5xl lg:text-7xl font-heading font-extrabold mb-8">Made to be <span class="text-vendly-coral">shared.</span></h3>
+            <p data-aos="fade-up" data-aos-delay="200" class="text-xl md:text-2xl text-gray-700 font-light leading-relaxed max-w-3xl mx-auto mb-16">
+                Onze machines zijn visueel aantrekkelijk en speciaal ontworpen om social media momenten te creëren. Dit zorgt niet alleen voor blije bezoekers, maar geeft uw locatie ook extra online zichtbaarheid.
+            </p>
+            
+            <!-- Typografische elementen in plaats van foto's -->
+            <div class="flex flex-wrap justify-center gap-6 text-xl md:text-2xl font-heading font-bold text-vendly-coral/80">
+                <span data-aos="zoom-in" data-aos-delay="100" class="bg-white px-8 py-4 rounded-full shadow-sm border border-gray-100 rotate-2 hover:rotate-0 transition-transform cursor-default">#VendlyMoments</span>
+                <span data-aos="zoom-in" data-aos-delay="200" class="bg-white px-8 py-4 rounded-full shadow-sm border border-gray-100 -rotate-3 hover:rotate-0 transition-transform cursor-default">#SummerVibes</span>
+                <span data-aos="zoom-in" data-aos-delay="300" class="bg-white px-8 py-4 rounded-full shadow-sm border border-gray-100 rotate-1 hover:rotate-0 transition-transform cursor-default">#ViralSnacks</span>
+                <span data-aos="zoom-in" data-aos-delay="400" class="bg-white px-8 py-4 rounded-full shadow-sm border border-gray-100 -rotate-2 hover:rotate-0 transition-transform cursor-default">#Experience</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SAMENWERKING & CTA -->
+    <section id="contact" class="py-32 bg-vendly-dark text-white relative overflow-hidden">
+        <!-- Decoratieve achtergrond elementen -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-vendly-coral/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-white/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 data-aos="fade-up" class="text-sm font-bold tracking-widest text-vendly-coral uppercase mb-8">Samenwerking</h2>
+            
+            <div data-aos="fade-up" data-aos-delay="100" class="flex flex-wrap justify-center gap-4 mb-20">
+                <span class="px-6 py-3 bg-white/5 rounded-full font-medium text-base border border-white/10 hover:bg-white/10 transition-colors cursor-default">Zomerbars</span>
+                <span class="px-6 py-3 bg-white/5 rounded-full font-medium text-base border border-white/10 hover:bg-white/10 transition-colors cursor-default">Events & Festivals</span>
+                <span class="px-6 py-3 bg-white/5 rounded-full font-medium text-base border border-white/10 hover:bg-white/10 transition-colors cursor-default">Recreatieplekken</span>
+                <span class="px-6 py-3 bg-white/5 rounded-full font-medium text-base border border-white/10 hover:bg-white/10 transition-colors cursor-default">Nightlife locaties</span>
+                <span class="px-6 py-3 bg-white/5 rounded-full font-medium text-base border border-white/10 hover:bg-white/10 transition-colors cursor-default">Commerciële ruimtes</span>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="200" class="bg-white rounded-[2.5rem] p-10 md:p-14 text-vendly-dark shadow-2xl max-w-2xl mx-auto relative">
+                <h3 class="text-4xl font-heading font-extrabold mb-4">Interesse in een samenwerking?</h3>
+                <p class="text-gray-600 text-lg mb-10 leading-relaxed">Neem contact met ons op om te bekijken of Vendly past op jouw locatie.</p>
+                
+                <form action="https://formspree.io/f/info@vendly.be" method="POST" class="space-y-5 text-left">
+                    <div>
+                        <input type="text" name="locatie" required class="w-full px-5 py-4 rounded-2xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-vendly-coral/50 focus:border-vendly-coral transition-colors text-lg" placeholder="Naam locatie / bedrijf">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <input type="text" name="naam" required class="w-full px-5 py-4 rounded-2xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-vendly-coral/50 focus:border-vendly-coral transition-colors text-lg" placeholder="Uw naam">
+                        </div>
+                        <div>
+                            <input type="email" name="email" required class="w-full px-5 py-4 rounded-2xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-vendly-coral/50 focus:border-vendly-coral transition-colors text-lg" placeholder="E-mailadres">
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full py-5 bg-vendly-coral text-white text-lg font-bold rounded-2xl hover:bg-orange-600 transition-colors duration-300 mt-4 shadow-lg shadow-vendly-coral/20">
+                        Contact opnemen
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-vendly-dark text-gray-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-3xl font-heading font-bold tracking-tight text-white">Vendly.</div>
+            <p class="text-base">© 2026 Vendly Belgium. All rights reserved.</p>
+            <div class="flex gap-8 text-base">
+                <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors">TikTok</a>
+                <a href="#" class="hover:text-white transition-colors">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+</body>
+</html>
